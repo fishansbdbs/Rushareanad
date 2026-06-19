@@ -1,4 +1,4 @@
-export const GAME_VERSION = "0.1.1";
+export const GAME_VERSION = "0.1.2";
 export const GAME_TITLE = "Rune Rush Arena";
 export const MAX_PLAYERS = 4;
 export const ARENA_RADIUS = 24;
