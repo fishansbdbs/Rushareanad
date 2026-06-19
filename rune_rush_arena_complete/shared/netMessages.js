@@ -1,0 +1,20 @@
+export const NET = {
+  CONNECT: "connect",
+  DISCONNECT: "disconnect",
+  SERVER_STATUS: "server:status",
+  ROOM_CREATE: "room:create",
+  ROOM_JOIN: "room:join",
+  ROOM_JOINED: "room:joined",
+  ROOM_ERROR: "room:error",
+  ROOM_UPDATE: "room:update",
+  ROOM_READY: "room:ready",
+  ROOM_SETTINGS: "room:settings",
+  ROOM_START: "room:start",
+  CLIENT_INPUT: "client:input",
+  CLIENT_ABILITY: "client:ability",
+  CLIENT_PING: "client:ping",
+  MATCH_SNAPSHOT: "match:snapshot",
+  MATCH_EVENT: "match:event",
+  MATCH_RESULTS: "match:results",
+  REMATCH: "match:rematch"
+};

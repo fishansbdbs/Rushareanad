@@ -1,0 +1,19 @@
+{
+  "name": "rune-rush-arena",
+  "version": "0.1.1",
+  "private": true,
+  "description": "A deployable Three.js multiplayer party arena game with Netlify client and Render Socket.IO server.",
+  "type": "module",
+  "scripts": {
+    "install:all": "npm install --prefix client && npm install --prefix server",
+    "dev:client": "npm run dev --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "build:client": "npm run build --prefix client",
+    "start:server": "npm start --prefix server",
+    "check": "npm run check --prefix client && npm run check --prefix server",
+    "zip": "powershell -ExecutionPolicy Bypass -File ./scripts/create-zip.ps1"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
